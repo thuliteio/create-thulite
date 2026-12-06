@@ -37,7 +37,7 @@
     "@types/cross-spawn": "^6.0.6",
     "@types/node": "^26.6.4",
     "@vercel/detect-agent": "^1.2.5",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "execa": "^10.0.1",
     "mri": "^1.2.0",
     "picocolors": "^1.1.1",
